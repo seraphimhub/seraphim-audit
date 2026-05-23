@@ -1,0 +1,18 @@
+Package: seraphim-audit
+Version: 1.0.0
+Architecture: all
+Maintainer: Barik (seraphimhub)
+Depends: python3 (>= 3.10)
+Filename: ./seraphim-audit_1.0.0_all.deb
+Size: 17144
+MD5sum: b270054575adf2e400bc4212baea4d0f
+SHA1: 1841e8db982a9b9e55f9d0cd644d3645994b5ec0
+SHA256: 5aaa3ce4ec13957547fc2971c5e98cc06ea149237ebfb907b6a15edae23175e6
+Section: utils
+Priority: optional
+Homepage: https://github.com/seraphimhub/seraphim-audit
+Description: Authorized non-destructive website security audit CLI
+ Seraphim Audit checks DNS, TLS, HTTP security headers, cookies, CORS,
+ HTML forms, mixed content, passive secret-pattern exposure, and produces
+ text, JSON, or Markdown reports for defensive security work.
+
