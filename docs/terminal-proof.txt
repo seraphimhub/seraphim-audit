@@ -1,0 +1,42 @@
+Unit test:
+
+$ python3 -m unittest discover -s tests -p 'test_*.py'
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.017s
+
+OK
+
+Smoke test:
+
+$ python3 -m seraphim_audit http://127.0.0.1:33793/ --authorized --max-pages 3 --delay 0 --timeout 3
+seraphim-audit v1.0.0
+Author: Barik (seraphimhub)
+Target: http://127.0.0.1:33793/
+Score: 0/100
+Duration: 0.15s
+Summary: critical=0 high=4 medium=3 low=7 info=4 total=18
+
+Pages:
+- [200] http://127.0.0.1:33793/ title='Fixture Home'
+- [200] http://127.0.0.1:33793/login title='Login'
+
+The full smoke test can be reproduced with:
+
+$ make smoke
+
+Debian package build:
+
+$ make deb
+bash scripts/build_deb.sh
+dpkg-deb: building package 'seraphim-audit' in '/mnt/c/Users/barik/Documents/Codex/2026-05-23/buatkan-tools-yang-sangat-powerfull-untuk/dist/seraphim-audit_1.0.0_all.deb'.
+/mnt/c/Users/barik/Documents/Codex/2026-05-23/buatkan-tools-yang-sangat-powerfull-untuk/dist/seraphim-audit_1.0.0_all.deb
+
+Local APT repository build:
+
+$ make apt-repo
+bash scripts/build_local_apt_repo.sh
+dpkg-scanpackages: warning: Packages in archive but missing from override file:
+dpkg-scanpackages: warning:   seraphim-audit
+dpkg-scanpackages: info: Wrote 1 entries to output Packages file.
+/mnt/c/Users/barik/Documents/Codex/2026-05-23/buatkan-tools-yang-sangat-powerfull-untuk/dist/aptrepo

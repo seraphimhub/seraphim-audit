@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "seraphim-audit"
+version = "1.0.0"
+description = "Authorized, non-destructive website security audit CLI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Barik (seraphimhub)" }
+]
+keywords = ["security", "audit", "headers", "tls", "website", "defensive"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Information Technology",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Security",
+]
+
+[project.scripts]
+seraphim-audit = "seraphim_audit.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["seraphim_audit*"]
